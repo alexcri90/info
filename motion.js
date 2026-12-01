@@ -14,3 +14,4 @@ if (!CSS.supports('animation-timeline: view()') || !CSS.supports('animation-rang
     }
   }
 }
+
